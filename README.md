@@ -53,10 +53,6 @@ Visit the live website to explore the interface and experience Nova Timer Free.
 
 Ideas, suggestions, and improvements are always welcome. If you have ideas that could make Nova Timer Free better, feel free to share them.
 
-## 📄 License
-
-Add your preferred open-source license here if you intend to distribute the source code.
-
 ---
 
 <p align="center">
