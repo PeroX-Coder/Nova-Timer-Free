@@ -49,10 +49,6 @@ Ready to make your time count?
 
 Visit the live website to explore the interface and experience Nova Timer Free.
 
-## 📸 Preview
-
-\<p align="center">   \<img src="Nova Timer Free Assets/Nova Timer Free Image 1\.png" alt="Nova Timer Free Preview" width="850"/> \</p>
-
 ## 🤝 Contributing
 
 Ideas, suggestions, and improvements are always welcome. If you have ideas that could make Nova Timer Free better, feel free to share them.
