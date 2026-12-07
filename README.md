@@ -59,4 +59,8 @@ Add your preferred open-source license here if you intend to distribute the sour
 
 ---
 
-\<p align="center">   Made with ❤️ for better time management.   \<br/>   \<strong>Nova Timer Free\</strong> 🌙 \</p>
+<p align="center">
+  Made with ❤️ for better time management.
+  <br/>
+  <strong>Nova Timer Free</strong> 🌙
+</p>
